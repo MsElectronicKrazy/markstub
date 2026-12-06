@@ -14,25 +14,35 @@
   <a href="https://markstub.vercel.app/"><b>Try it →</b></a>
 </p>
 
+## ✨ Highlights
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔎 Correct searches</h3>
+      Builds exact-phrase USPTO trademark searches, with no search syntax to learn.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏷️ Class suggestions</h3>
+      A starting point for which classes to search.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📋 Status lookup</h3>
+      Check an application's status from its number.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔒 Private</h3>
+      Runs in your browser. No account, and nothing you type is sent anywhere.
+    </td>
+  </tr>
+</table>
+
+> [!NOTE]
+> A starting point for due diligence, not legal advice.
+
 ---
 
-## ✨ Features
-
-- Builds exact-phrase USPTO trademark search queries, so you don't need to learn the search syntax.
-- Suggests which classes to search, as a starting point.
-- Looks up an application's status.
-- Narrows thousands of results to a short list for your own review. It is a starting point for due diligence, not legal advice.
-- Runs entirely in your browser: no account and no backend. Anonymous, cookieless page-view counts only; nothing you type is sent anywhere.
-
-## 🚀 Getting started
-
-Open `index.html` in a browser, or use the live version at [markstub.vercel.app](https://markstub.vercel.app/).
-
-```bash
-npm run dev     # local server on port 3000
-npm test        # tests
-```
-
-## 📄 License
-
-[MIT](LICENSE). Built by Michelle O. Daniel.
+<p align="center"><sub><a href="LICENSE">MIT</a>. Built by Michelle O. Daniel.</sub></p>
+<p align="center"><sub>Made by <a href="https://github.com/MsElectronicKrazy">ElectronicKrazy</a> &nbsp;·&nbsp; <a href="https://michelleodaniel.com/">michelleodaniel.com</a> &nbsp;·&nbsp; <a href="docs/DEVELOPMENT.md">Developer guide</a></sub></p>
