@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t">
+  <title id="t">Markstub: Free trademark search help for founders</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#1a1240"/></linearGradient>
+    <linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3ef0ff"/><stop offset="1" stop-color="#ffd60a"/></linearGradient>
+    <radialGradient id="gl" cx="0.85" cy="0.45" r="0.45"><stop offset="0" stop-color="#ffd60a" stop-opacity="0.30"/><stop offset="1" stop-color="#ffd60a" stop-opacity="0"/></radialGradient>
+    <pattern id="gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity="0.04"/></pattern>
+  </defs>
+  <style>
+    .k{font:500 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#3ef0ff;fill-opacity:.85}
+    .n{font:800 72px 'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;letter-spacing:-1px}
+    .g{font:500 24px 'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#c9cdf2}
+    .tr{fill:none;stroke:#3ef0ff;stroke-opacity:.35;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .t2{stroke:#ffd60a}
+    .p{fill:#3ef0ff;animation:p 2.4s ease-in-out infinite} .p2{fill:#ffd60a;animation-delay:1.2s}
+    @keyframes p{0%,100%{opacity:.25}50%{opacity:1}}
+    @media (prefers-reduced-motion: reduce){.p{animation:none}}
+  </style>
+  <rect width="1200" height="260" fill="url(#bg)"/><rect width="1200" height="260" fill="url(#gr)"/><rect width="1200" height="260" fill="url(#gl)"/>
+  <path class="tr" d="M1200 60H1070l-30 30H950"/>
+  <path class="tr t2" d="M1200 140H1100l-40 40H990"/>
+  <path class="tr" d="M1200 215H1060l-25-25H960"/>
+  <circle cx="950" cy="90" r="7" fill="#0b1026" stroke="#3ef0ff" stroke-width="2"/><circle class="p" cx="950" cy="90" r="3"/>
+  <circle cx="990" cy="180" r="7" fill="#0b1026" stroke="#ffd60a" stroke-width="2"/><circle class="p p2" cx="990" cy="180" r="3"/>
+  <circle cx="960" cy="190" r="6" fill="#0b1026" stroke="#3ef0ff" stroke-width="2"/>
+  <text x="70" y="84" class="k">MsElectronicKrazy / markstub</text>
+  <text x="66" y="162" class="n" fill="url(#tx)">Markstub</text>
+  <text x="70" y="208" class="g">Free trademark search help for founders</text>
+</svg>

@@ -1,31 +1,48 @@
-# Markstub
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Markstub: Free trademark search help for founders" width="100%">
+</p>
 
-A free, open-source trademark search assistant.
+<p align="center">
+  <img src="https://img.shields.io/badge/status-Live-2EA043?style=for-the-badge" alt="Status: Live">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+</p>
 
-Markstub is a single-file, static web tool built to make trademark searching
-more approachable for first-time founders and small business owners who find
-the USPTO's own search interface confusing. It doesn't replace due diligence
-or legal advice — it's built to help you narrow a search from thousands of
-results down to a manageable few, so you know what to look at more closely.
+<p align="center"><b>A free, open-source trademark search assistant that helps first-time founders build correct USPTO searches.</b></p>
 
-## What it does
+<p align="center">
+  <a href="https://markstub.vercel.app/"><b>Try it →</b></a>
+</p>
 
-- Helps you build exact-phrase USPTO trademark search queries and look up
-  application status, without needing to already understand the USPTO's
-  search syntax
-- Narrows results down to a shortlist for your own further review — it is a
-  starting point for due diligence, not a substitute for it
-- Runs entirely in the browser — no account and no backend. The site uses
-  Vercel Web Analytics for anonymous, cookieless page-view counts; nothing you
-  type into the tool is sent anywhere
+## ✨ Highlights
 
-## Getting started
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔎 Correct searches</h3>
+      Builds exact-phrase USPTO trademark searches, with no search syntax to learn.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏷️ Class suggestions</h3>
+      A starting point for which classes to search.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📋 Status lookup</h3>
+      Check an application's status from its number.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔒 Private</h3>
+      Runs in your browser. No account, and nothing you type is sent anywhere.
+    </td>
+  </tr>
+</table>
 
-Open `index.html` in a browser, or visit the live version at:
-[markstub.vercel.app](https://markstub.vercel.app/)
+> [!NOTE]
+> A starting point for due diligence, not legal advice.
 
-## License
+---
 
-MIT License — see [LICENSE](./LICENSE) for details.
-
-Built by Michelle O. Daniel.
+<p align="center"><sub><a href="LICENSE">MIT</a>. Built by Michelle O. Daniel.</sub></p>
+<p align="center"><sub>Made by <a href="https://github.com/MsElectronicKrazy">ElectronicKrazy</a> &nbsp;·&nbsp; <a href="https://michelleodaniel.com/">michelleodaniel.com</a> &nbsp;·&nbsp; <a href="docs/DEVELOPMENT.md">Developer guide</a></sub></p>
