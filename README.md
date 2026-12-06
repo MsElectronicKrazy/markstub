@@ -1,31 +1,38 @@
-# Markstub
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Markstub: Free trademark search help for founders" width="100%">
+</p>
 
-A free, open-source trademark search assistant.
+<p align="center">
+  <img src="https://img.shields.io/badge/status-Live-2EA043?style=for-the-badge" alt="Status: Live">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+</p>
 
-Markstub is a single-file, static web tool built to make trademark searching
-more approachable for first-time founders and small business owners who find
-the USPTO's own search interface confusing. It doesn't replace due diligence
-or legal advice — it's built to help you narrow a search from thousands of
-results down to a manageable few, so you know what to look at more closely.
+<p align="center"><b>A free, open-source trademark search assistant that helps first-time founders build correct USPTO searches.</b></p>
 
-## What it does
+<p align="center">
+  <a href="https://markstub.vercel.app/"><b>Try it →</b></a>
+</p>
 
-- Helps you build exact-phrase USPTO trademark search queries and look up
-  application status, without needing to already understand the USPTO's
-  search syntax
-- Narrows results down to a shortlist for your own further review — it is a
-  starting point for due diligence, not a substitute for it
-- Runs entirely in the browser — no account and no backend. The site uses
-  Vercel Web Analytics for anonymous, cookieless page-view counts; nothing you
-  type into the tool is sent anywhere
+---
 
-## Getting started
+## ✨ Features
 
-Open `index.html` in a browser, or visit the live version at:
-[markstub.vercel.app](https://markstub.vercel.app/)
+- Builds exact-phrase USPTO trademark search queries, so you don't need to learn the search syntax.
+- Suggests which classes to search, as a starting point.
+- Looks up an application's status.
+- Narrows thousands of results to a short list for your own review. It is a starting point for due diligence, not legal advice.
+- Runs entirely in your browser: no account and no backend. Anonymous, cookieless page-view counts only; nothing you type is sent anywhere.
 
-## License
+## 🚀 Getting started
 
-MIT License — see [LICENSE](./LICENSE) for details.
+Open `index.html` in a browser, or use the live version at [markstub.vercel.app](https://markstub.vercel.app/).
 
-Built by Michelle O. Daniel.
+```bash
+npm run dev     # local server on port 3000
+npm test        # tests
+```
+
+## 📄 License
+
+[MIT](LICENSE). Built by Michelle O. Daniel.
